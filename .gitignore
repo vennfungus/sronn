@@ -1,0 +1,11 @@
+# Local environment files
+.py[cod]
+.venv
+__pycache__
+.pytest_cache
+
+# testing and plot results
+tests/
+
+# Local data files
+data_samples/
