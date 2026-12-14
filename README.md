@@ -1,4 +1,4 @@
-# System of recommendation optimised using neural networks (S.R.O.N.N)
+# System of Recommendation Optimised with Neural Networks (S.R.O.N.N)
 
 This is a personal project, with primary goal of building a recommendation system designed to provide suggestions for online platforms—such as e-commerce sites or social media—based on a mathematical foundation that leverages users' past selection habits.
 
